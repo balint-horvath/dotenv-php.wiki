@@ -1,38 +1,3 @@
-# dotenv
-Simple .env file parser and ENV loader (`.env` to `getenv()` and `$_ENV`) based on standard PHP INI parser (parse_ini_file).
-
-**Supported methods:**
-- **getenv(variable)**
-- **getenv(section_variable)**
-- **$_ENV[variable]**
-- **$_ENV[section_variable]**
-- **$dotenv->variable**
-- **$dotenv->section->variable**
-- **$dotenv[variable]**
-- **$dotenv[section][variable]**
-
-# Examples
-- [Usage Example (PHP Code)](/examples/usage.php)
-- [Example INI (.ini)](/examples/.env)
-
-# Installation
-
-To install this library, you need to use Composer in your project. If you are not using Composer yet, here's how to install:
-
-```bash
-curl -sS https://getcomposer.org/installer | php
-```
-
-## via Composer
-
-```bash
-composer require balint-horvath/dotenv-php
-```
-
-### Phar
-```bash
-php composer.phar require balint-horvath/dotenv-php
-```
 
 # Example Environment File (INI) (.env)
 
@@ -146,19 +111,3 @@ $dotenv = new \BalintHorvath\DotEnv\DotEnv(APP_DIR);
     API User: <?=$dotenv['API']['apiUser']?>
     API Key: <?=$dotenv['API']['apiKey']?>
 ```
-
-
-# Dependencies
-- [PHP 7 (php:>=7.0)](http://php.net/)
-
-# Developer Dependencies
-- [Kahlan 4 (kahlan/kahlan:^4.0)]((https://kahlan.github.io/docs/))
-
-# Unit & BDD Test
-This package has included test cases for [Kahlan](https://kahlan.github.io/docs/).
-
-
-# PSR
-
-## PSR-4 Autoload
-- \\BalintHorvath\\DotEnv\\
