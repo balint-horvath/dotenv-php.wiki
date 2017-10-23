@@ -1,0 +1,1 @@
+dotenv - Simple .env file parser and ENV loader (`.env` to `getenv()` and `$_ENV`) based on standard PHP INI parser (parse_ini_file).
