@@ -1,1 +1,4 @@
-Welcome to the dotenv-php wiki!
+
+- [Installation](Installation)
+- [Initialization](Initialization)
+- [Getting Environment Variables](Getting Environment Variables)
